@@ -137,10 +137,12 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .visit{margin-top:28px}
 .visit a{display:inline-flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:center;background:var(--sky);color:var(--night);text-decoration:none;border-radius:99px;padding:13px 26px;font-weight:600}
 .visit bdi{font-weight:400}
+nav{position:relative;z-index:5}
+nav .lang{display:inline-grid;place-items:center;width:40px;height:40px;padding:0}
 </style>
 </head>
 <body>
-<nav class="wrap label"><a class="logo" href="#top"><img src="brand/mouie-black.png" width="424" height="204" alt="Mouie، محمد الموعي"></a><div><a class="hide" href="#work">أعمالي</a><a class="pill lang" href="index.html" lang="en">English</a><a class="pill" href="#contact">تواصل</a></div></nav>
+<nav class="wrap label"><a class="logo" href="#top"><img src="brand/mouie-black.png" width="424" height="204" alt="Mouie، محمد الموعي"></a><div><a class="hide" href="#work">أعمالي</a><a class="pill lang" href="index.html" lang="en" aria-label="View in English" title="View in English"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9"/></svg></a><a class="pill" href="#contact">تواصل</a></div></nav>
 <main id="top">
 <header class="wrap hero">
 <p class="label">محمد الموعي · مصمم هويات بصرية</p>
