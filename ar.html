@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد الموعي · مصمم هويات بصرية</title>
+<meta name="description" content="Brand designer. هويات بصرية لحاوي وهومويل.">
+<meta property="og:title" content="محمد الموعي · مصمم هويات بصرية">
+<meta property="og:description" content="هويات بصرية لحاوي وهومويل.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://mo-almouie.pages.dev/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa&family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Figtree:wght@400;500;600&family=Caveat:wght@500&family=Cairo:wght@700&family=Poppins:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--snow:#f5f7f9;--frost:#e9edf1;--mist:#d5dbe1;--slate:#5c646d;--coal:#1b1f24;--night:#13161a;
+--sky:linear-gradient(115deg,#6f9fc4,#9cc4df 55%,#b9d3e4);--display:"Bricolage Grotesque",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--snow);color:var(--coal);font:16px/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:1240px;margin:0 auto;padding-left:24px;padding-right:24px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid #6f9fc4;outline-offset:3px}
+.label{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+nav a{text-decoration:none}
+nav div{display:flex;gap:26px;align-items:center}
+.pill{border:1px solid var(--mist);border-radius:99px;padding:8px 18px;background:#fff}
+.hero{position:relative;padding-top:40px;padding-bottom:56px;min-height:calc(100svh - 84px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;inset:-90px calc(50% - 50vw) 0;background:radial-gradient(58% 55% at 50% 38%,#c3dbec66,transparent 72%)}
+.hero .label{color:var(--slate);margin-bottom:26px}
+h1{text-wrap:balance;font:600 clamp(42px,8.6vw,118px)/1.02 var(--display);letter-spacing:-.04em;max-width:11.5em}
+.scribbled{position:relative;display:inline-block;white-space:nowrap}
+.scribbled svg{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.26em;overflow:visible}
+.intro-line{max-width:520px;font-size:18px;color:var(--slate);margin-top:34px}
+.cue{margin-top:40px;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--slate)}
+.cue span{font:500 27px/1.2 Caveat,cursive;rotate:-4deg}
+.cue svg{width:96px;height:128px;margin-top:4px;overflow:visible}
+.ink{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.draw{stroke-dasharray:1;animation:draw 1.5s ease-out both}
+.d2{animation-delay:1.3s;animation-duration:.5s}
+@keyframes draw{from{stroke-dashoffset:1;opacity:0}8%{opacity:1}to{stroke-dashoffset:0}}
+.marquee{border-block:1px solid var(--mist);overflow:hidden;white-space:nowrap;padding:18px 0;color:var(--slate)}
+.marquee div{display:inline-block;animation:slide 40s linear infinite}
+.marquee span{font:400 24px var(--display);margin:0 28px}
+.marquee b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sky);font-size:0}
+@keyframes slide{to{transform:translateX(-50%)}}
+h2{font:600 clamp(38px,6vw,78px)/1.02 var(--display);letter-spacing:-.035em}
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;padding-top:96px;padding-bottom:36px}
+.note{display:flex;align-items:flex-end;gap:8px;color:var(--slate);font:500 25px/1.1 Caveat,cursive}
+.note svg{width:64px;height:44px;overflow:visible}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;padding-bottom:110px}
+.card{text-decoration:none;display:block;border-radius:28px;padding:12px;background:#fff;border:1px solid var(--mist);transition:translate .4s,box-shadow .4s}
+.card:hover{translate:0 -6px;box-shadow:0 30px 50px -24px #1b1f2440}
+.stage{height:clamp(340px,40vw,470px);border-radius:18px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.night .stage{background:linear-gradient(165deg,#2b3139,#15181c)}
+.day .stage{background:linear-gradient(165deg,#fbfcfd,#e6ebf0)}
+.float{display:flex;flex-direction:column;align-items:center;gap:26px;animation:float 6s ease-in-out infinite}
+.day .float{animation-delay:-3s}
+@keyframes float{50%{translate:0 -16px}}
+.shadow{position:absolute;bottom:30px;width:150px;height:14px;border-radius:50%;background:#0007;filter:blur(10px);animation:shade 6s ease-in-out infinite}
+.day .shadow{background:#1b1f2433;animation-delay:-3s}
+@keyframes shade{50%{scale:.72;opacity:.55}}
+.float .icon{width:118px;height:118px;border-radius:26px}
+.float .word{width:150px;height:auto}
+.float .mark{width:170px;height:auto}
+.hw-word{font:900 34px/1 Poppins,sans-serif;letter-spacing:.22em;margin-right:-.22em;color:#1e1c41}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 12px 8px}
+.meta strong{font:600 26px/1.2 var(--display)}
+.meta small{display:block;font-size:14px;color:var(--slate)}
+.meta i{font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--sky);color:var(--night);font-size:20px;flex:none}
+.project{padding:104px 0 88px}
+.p-hawi{background:var(--coal);color:var(--snow);--soft:#b4bcc5;--tone:#9cc4df}
+.p-hw{background:var(--frost);color:var(--coal);--soft:#4f5761;--tone:#4d7da3}
+.p-head{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:52px}
+.p-head .label{color:var(--tone);margin-bottom:18px}
+.p-head h2 .ar{font:700 .6em Cairo,sans-serif;margin-left:.3em;color:var(--soft)}
+.p-head p.text{font-size:18px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;list-style:none}
+.chips li{border:1px solid #8b949e66;border-radius:99px;padding:4px 14px;font-size:13px}
+.dots{display:flex;margin-top:22px}
+.dots i{width:28px;height:28px;border-radius:50%;margin-right:-6px;border:2px solid #ffffff66}
+.track{--side:max(24px,calc((100% - 1192px)/2));display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--side) 26px;scroll-padding-inline:var(--side);scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.slide{flex:0 0 min(960px,86vw);scroll-snap-align:start;border:0;background:none;padding:0;cursor:inherit}
+.track::after{content:"";flex:0 0 max(1px,calc(100% - min(960px,86vw) - var(--side)*2))}
+.slide img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 18px 40px -12px #0005;-webkit-user-drag:none}
+.controls{display:flex;align-items:center;gap:18px}
+.arrow{width:50px;height:50px;border-radius:50%;border:1px solid #8b949e80;background:none;color:inherit;font-size:20px;cursor:pointer;flex:none}
+.arrow:hover{background:var(--sky);border-color:transparent;color:var(--night)}
+.arrow:disabled{opacity:.3;pointer-events:none}
+.bar{flex:1;height:2px;background:#8b949e4d;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--sky);transition:width .25s}
+.count{font-variant-numeric:tabular-nums;font-size:14px;min-width:62px;text-align:center}
+.hint{font-size:13px;color:var(--soft);margin-top:14px}
+footer{background:radial-gradient(60% 70% at 85% 0,#7fabcc26,transparent 70%),var(--night);color:var(--snow);padding:110px 0 36px}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:48px}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;border:1px solid #ffffff24;border-radius:20px;padding:24px 28px;transition:background .3s,border-color .3s}
+.contact:hover{background:linear-gradient(115deg,#6f9fc433,#b9d3e41a);border-color:#9cc4df80}
+.contact small{display:block;color:#aab3bc}
+.contact strong{font:500 clamp(24px,3vw,32px)/1.3 var(--display)}
+.foot-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid #ffffff24;margin-top:72px;padding-top:22px;color:#aab3bc}
+dialog{margin:auto;border:0;padding:0;background:transparent;color:#fff;max-width:100vw;max-height:100vh;overflow:hidden}
+dialog::backdrop{background:#0d0f12f5}
+dialog img{display:block;max-width:96vw;max-height:84vh;margin:auto}
+.nav{display:flex;justify-content:center;gap:12px;margin-top:14px}
+.nav button{background:#ffffff1f;border:0;color:#fff;border-radius:99px;padding:10px 22px;font:inherit;cursor:pointer}
+@media(max-width:760px){
+nav .hide{display:none}
+.hero{min-height:calc(100svh - 80px);padding-top:16px}
+.p-head{grid-template-columns:1fr;gap:24px}
+.project{padding:76px 0 64px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.logo img{display:block;width:104px;height:auto}
+.foot-logo{width:132px;height:auto}
+.foot-row{align-items:center}
+html[lang=ar]{--display:Alexandria,sans-serif}
+[lang=ar] body{font-family:"IBM Plex Sans Arabic",sans-serif}
+[lang=ar] *:not(.hw-word){letter-spacing:0!important}
+[lang=ar] h1{line-height:1.35;font-size:clamp(38px,7vw,96px)}
+[lang=ar] h2{line-height:1.3}
+[lang=ar] .label{font-size:14px}
+[lang=ar] .cue span,[lang=ar] .note{font-family:"Aref Ruqaa",serif}
+[lang=ar] .note svg{transform:scaleX(-1)}
+[lang=ar] .marquee{direction:ltr}
+[lang=ar] .bar i{left:auto;right:0}
+[lang=ar] .p-head h2 .ar{font-family:"Bricolage Grotesque",sans-serif;color:var(--soft)}
+[lang=ar] .hw-word{margin:0;direction:ltr}
+[lang=ar] .count{direction:ltr}
+[lang=ar] .p-head h2 .ar{margin-right:.3em}
+bdi,.ltr{direction:ltr;unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<nav class="wrap label"><a class="logo" href="#top"><img src="brand/mouie-black.png" width="424" height="204" alt="Mouie، محمد الموعي"></a><div><a class="hide" href="#work">أعمالي</a><a class="pill lang" href="index.html" lang="en">English</a><a class="pill" href="#contact">تواصل</a></div></nav>
+<main id="top">
+<header class="wrap hero">
+<p class="label">محمد الموعي · مصمم هويات بصرية</p>
+<h1>علامات لها <span class="scribbled">شكلها<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0"><stop stop-color="#6f9fc4"/><stop offset="1" stop-color="#a9cbe2"/></linearGradient></defs><path class="draw" pathLength="1" d="M4 15C58 7 132 5 196 8s84 6 98 3M38 21c60-6 130-7 214-3" fill="none" stroke="url(#sky)" stroke-width="5" stroke-linecap="round"/></svg></span> الخاص.</h1>
+<p class="intro-line">أبني هويات بصرية متكاملة، من أول رسمة للشعار إلى الألوان والخط والشاشات والمطبوعات والشارع.</p>
+<a class="cue" href="#work"><span>انزل لتحت، الأعمال من هنا</span>
+<svg viewBox="0 0 96 128" aria-hidden="true"><path class="ink draw" pathLength="1" d="M46 4C40 22 22 34 26 50c3 13 30 16 32 2 2-12-18-14-22 2-6 22 16 34 14 62"/><path class="ink draw d2" pathLength="1" d="M36 102c6 5 11 11 14 16 3-7 8-13 15-17"/></svg></a>
+</header>
+<div class="marquee" aria-hidden="true"><div><span>تصميم الشعارات</span><b>&#10022;</b><span>الهوية البصرية</span><b>&#10022;</b><span>أنظمة الألوان</span><b>&#10022;</b><span>الخطوط</span><b>&#10022;</b><span>واجهات التطبيقات</span><b>&#10022;</b><span>المواقع</span><b>&#10022;</b><span>المطبوعات</span><b>&#10022;</b><span>إعلانات الطرق</span><b>&#10022;</b><span>محتوى التواصل</span><b>&#10022;</b><span>تصميم الشعارات</span><b>&#10022;</b><span>الهوية البصرية</span><b>&#10022;</b><span>أنظمة الألوان</span><b>&#10022;</b><span>الخطوط</span><b>&#10022;</b><span>واجهات التطبيقات</span><b>&#10022;</b><span>المواقع</span><b>&#10022;</b><span>المطبوعات</span><b>&#10022;</b><span>إعلانات الطرق</span><b>&#10022;</b><span>محتوى التواصل</span><b>&#10022;</b></div></div>
+<div id="work" class="wrap">
+<div class="work-head"><h2>أعمال مختارة</h2><p class="note">اضغط على الشعار لترى قصته<svg viewBox="0 0 64 44" aria-hidden="true"><path class="ink" d="M3 14C24 4 50 10 52 36M43 29c4 3 7 6 9 10 2-5 5-8 9-11"/></svg></p></div>
+<div class="cards">
+<a class="card night" href="#hawi"><div class="stage"><span class="shadow"></span><div class="float"><img class="icon" src="brand/hawi-icon.png" alt=""><img class="word" src="brand/hawi-wordmark.svg" alt="شعار حاوي"></div></div><div class="meta"><div><strong>حاوي</strong><small>تطبيق دراسة لطلاب الطب</small></div><i>&#8595;</i></div></a>
+<a class="card day" href="#homewell"><div class="stage"><span class="shadow"></span><div class="float"><img class="mark" src="brand/homewell-mark.svg" alt="شعار هومويل"><span class="hw-word">HOMEWELL</span></div></div><div class="meta"><div><strong>هومويل</strong><small>وسيط تأمين مستقل</small></div><i>&#8595;</i></div></a>
+</div>
+</div>
+<section id="hawi" class="project p-hawi">
+<div class="wrap p-head">
+<div><p class="label">٠١ · هوية وتطبيق ومحتوى</p><h2>حاوي<span class="ar">Hawi</span></h2></div>
+<div><p class="text">تطبيق دراسة لطلاب الطب. يُقرأ الرمز حرف H، ويُقرأ أيضاً خلية في منتصف الانقسام.</p>
+<ul class="chips"><li>الشعار</li><li>أيقونة التطبيق</li><li>الألوان والخط</li><li>صفحة الهبوط</li><li>شاشات التطبيق</li><li>محتوى التواصل</li></ul>
+<div class="dots" aria-hidden="true"><i style="background:#0a7373"></i><i style="background:#4cc9bd"></i><i style="background:#c8e9e9"></i><i style="background:#23342f"></i><i style="background:#131314"></i></div></div>
+</div>
+<div class="deck" role="group" aria-label="عرض حاوي">
+<div class="track" tabindex="0">
+<button class="slide" aria-label="تكبير شريحة حاوي 1 of 14"><img src="hawi/01.webp" width="1920" height="1080" alt="عرض الهوية البصرية تطبيق الدراسة لطلاب الطب HAWIAPP.COM" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 2 of 14"><img src="hawi/02.webp" width="1920" height="1080" alt="ما هو حاوي أسئلة الدورات، مرتّبة كما يدرس الطالب لطلاب الكليات الطبية: بنوك أسئلة مرتّبة حسب المحاضرة وسنة الدورة، مع الإجابة الصحيحة وشرحها. بنوك الأسئلة أسئلة الدورات السابقة لكل مادة، مع فرز حسب المحاضرة والسنة. البطاقات حزمة بطاقات لكل " loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 3 of 14"><img src="hawi/03.webp" width="1920" height="1080" alt="معنى الشعار حرف H، وخلية في منتصف الانقسام حرف H مجرّد أول حرف من HAWI، مرسوماً بشكل عضوي. خلية تنقسم قطبان وصبغيات تتباعد وخصر يضيق: خلية تصير خليتين." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 4 of 14"><img src="hawi/04.webp" width="1920" height="1080" alt="أيقونة التطبيق وجهان: ليلي ونهاري الأيقونة الداكنة الأيقونة الفاتحة" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 5 of 14"><img src="hawi/05.webp" width="1920" height="1080" alt="الألوان والخط الأزرق المخضرّ يقود، وسماء الليل تسنده الأساسي #0A7373 الأساسي الليلي #4CC9BD الحاوية #C8E9E9 السطح #F7FCFE الحبر #23342F الليل #131314 Cairo · العناوين والواجهة أسئلة امتحانك، قبل الامتحان JetBrains Mono · تفاصيل المنشورات 01" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 6 of 14"><img src="hawi/06.webp" width="1920" height="1080" alt="الاتجاه البصري للمنشورات سماء ليلية، ووهج الشفق" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 7 of 14"><img src="hawi/07.webp" width="1920" height="1080" alt="الموقع الإلكتروني الواجهة الأساسية «أسئلة امتحانك، قبل الامتحان». زرّا التحميل وإنشاء الحساب جنباً إلى جنب." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 8 of 14"><img src="hawi/08.webp" width="1920" height="1080" alt="الموقع الإلكتروني خاتمة بسماء الليل الشعار العمودي والعبارة التسويقية وقنوات تيليغرام." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 9 of 14"><img src="hawi/09.webp" width="1920" height="1080" alt="التطبيق · الوضع النهاري ادرس، خطّط، وركّز جلسة التركيز بنك الأسئلة مساحتي المختبر" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 10 of 14"><img src="hawi/10.webp" width="1920" height="1080" alt="التطبيق · الوضع الليلي النظام نفسه ليلاً جلسة التركيز بنك الأسئلة مساحتي المختبر" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 11 of 14"><img src="hawi/11.webp" width="1920" height="1080" alt="التطبيق · حكيم والإحصائيات مساعد ذكي وتقدّم تراه الاستمرارية الحلقات اليومية إحصائياتي حكيم" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 12 of 14"><img src="hawi/12.webp" width="1920" height="1080" alt="المحتوى · المجموعة الداكنة دليل من التطبيق، اقتباس، ودعوة للتجربة" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 13 of 14"><img src="hawi/13.webp" width="1920" height="1080" alt="المحتوى · أغلفة السلاسل نظام غلاف واحد لكل المواضيع" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة حاوي 14 of 14"><img src="hawi/14.webp" width="1920" height="1080" alt="امتحانك القادم يبدأ من هنا HAWIAPP.COM · T.ME/HAWIAPP" loading="lazy" draggable="false"></button>
+</div>
+<div class="wrap controls"><button class="arrow" data-d="-1" aria-label="الشريحة السابقة">&#8594;</button><div class="bar"><i></i></div><span class="count" aria-live="polite"></span><button class="arrow" data-d="1" aria-label="الشريحة التالية">&#8592;</button></div>
+<p class="wrap hint">اسحب يميناً ويساراً، واضغط على الشريحة لتكبيرها.</p>
+</div>
+</section>
+<section id="homewell" class="project p-hw">
+<div class="wrap p-head">
+<div><p class="label">٠٢ · هوية وموقع</p><h2>هومويل</h2></div>
+<div><p class="text">تجديد هوية الأوراق الثلاث وتصميم موقع لوسيط تأمين مستقل في أونتاريو، كاليفورنيا. نُفّذ العمل في <bdi>Vision Creative Studio</bdi>. العرض باللغة الإنكليزية.</p>
+<ul class="chips"><li>نظام الشعار</li><li>الألوان والخط</li><li>الأيقونات</li><li>الموقع</li><li>المطبوعات</li><li>إعلانات الطرق</li></ul>
+<div class="dots" aria-hidden="true"><i style="background:#00aafe"></i><i style="background:#25db72"></i><i style="background:#fc5e2e"></i><i style="background:#1e1c41"></i><i style="background:#5b42f1"></i></div></div>
+</div>
+<div class="deck" role="group" aria-label="عرض هومويل">
+<div class="track" tabindex="0">
+<button class="slide" aria-label="تكبير شريحة هومويل 1 of 21"><img src="homewell/01.webp" width="1920" height="1080" alt="BRAND IDENTITY &amp; WEBSITE Homewell Independent insurance broker, California Vision Creative Studio" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 2 of 21"><img src="homewell/02.webp" width="1920" height="1080" alt="THE CLIENT Homewell Insurance An independent brokerage in Ontario, California, comparing carriers to find coverage for businesses and families. 40+ years of combined team experience 500+ insured companies 4.9/5 star rating for service 2 lin" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 3 of 21"><img src="homewell/03.webp" width="1920" height="1080" alt="HOW WE WORKED From discovery to launch 1 Discovery Goals and problems 2 Research &amp; strategy The ground the brand stands on 3 Mood boards Directions to choose between 4 Visual identity Logo, colour, type, icons 5 Web Planning and build" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 4 of 21"><img src="homewell/04.webp" width="1920" height="1080" alt="LOGO The three-leaf mark HOMEWELL" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 5 of 21"><img src="homewell/05.webp" width="1920" height="1080" alt="COLOUR Calm base, bright leaves Leaf blue #00AAFE Leaf green #25DB72 Leaf orange #FC5E2E Ink navy #1E1C41 Action violet #5B42F1 Periwinkle #D5D9F9 Lavender white #F3F3FF" loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 6 of 21"><img src="homewell/06.webp" width="1920" height="1080" alt="TYPOGRAPHY A modern sans with a classic serif Aa Poppins Headings, navigation and buttons. The Black weight carries the wordmark. Aa Amiri Body copy, so longer explanations of cover read warmly and clearly." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 7 of 21"><img src="homewell/07.webp" width="1920" height="1080" alt="DIRECTION Where it started Two mood boards of reference work set the colour and tone before design began." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 8 of 21"><img src="homewell/08.webp" width="1920" height="1080" alt="THE REDESIGN Old mark, new mark Same three petals, with flatter, brighter colour and a fixed ratio between mark and name." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 9 of 21"><img src="homewell/09.webp" width="1920" height="1080" alt="LOGO SYSTEM One mark, many settings Stacked and horizontal lockups, one-colour versions, and the petal shape carried into imagery." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 10 of 21"><img src="homewell/10.webp" width="1920" height="1080" alt="OUT OF HOME On the street Billboards, a site hoarding and posters built on the petals and short, direct lines." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 11 of 21"><img src="homewell/11.webp" width="1920" height="1080" alt="PRINT In the hand Business cards, a claims folder with letterhead, and flyers in the brand colours." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 12 of 21"><img src="homewell/12.webp" width="1920" height="1080" alt="WEBSITE The home page The mark opens onto the California skyline, with two clear actions: get a quote or call." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 13 of 21"><img src="homewell/13.webp" width="1920" height="1080" alt="ICONOGRAPHY Business cover Line icons on light tiles, with a coloured rule on each card so a long list stays easy to scan." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 14 of 21"><img src="homewell/14.webp" width="1920" height="1080" alt="ICONOGRAPHY Personal cover The same card system, with dark tiles and illustrated icons that set personal lines apart." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 15 of 21"><img src="homewell/15.webp" width="1920" height="1080" alt="INDUSTRY PAGES Nine industries Each page has its own tint and flat illustration, while type, layout and button stay the same." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 16 of 21"><img src="homewell/16.webp" width="1920" height="1080" alt="INSURANCE PAGES A colour for every cover Business and personal pages each take a bold field and one white illustration." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 17 of 21"><img src="homewell/17.webp" width="1920" height="1080" alt="LEAF CARDS · INDUSTRIES Out of the leaf The petal shape becomes a photo frame, with the subject breaking out of the curve." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 18 of 21"><img src="homewell/18.webp" width="1920" height="1080" alt="LEAF CARDS · BUSINESS Business insurance One frame across the business pages, mirrored left and right as the page scrolls." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 19 of 21"><img src="homewell/19.webp" width="1920" height="1080" alt="LEAF CARDS · BUSINESS Business insurance, continued People at work, places and objects all sit inside the same curve." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 20 of 21"><img src="homewell/20.webp" width="1920" height="1080" alt="LEAF CARDS · PERSONAL Personal insurance Homes, families and belongings, framed the same way as the business side." loading="lazy" draggable="false"></button>
+<button class="slide" aria-label="تكبير شريحة هومويل 21 of 21"><img src="homewell/21.webp" width="1920" height="1080" alt="HOMEWELL Brand identity and website by Vision Creative Studio homewellinsurance.com" loading="lazy" draggable="false"></button>
+</div>
+<div class="wrap controls"><button class="arrow" data-d="-1" aria-label="الشريحة السابقة">&#8594;</button><div class="bar"><i></i></div><span class="count" aria-live="polite"></span><button class="arrow" data-d="1" aria-label="الشريحة التالية">&#8592;</button></div>
+<p class="wrap hint">اسحب يميناً ويساراً، واضغط على الشريحة لتكبيرها.</p>
+</div>
+</section>
+</main>
+<footer id="contact"><div class="wrap"><h2>عندك علامة<br>تحتاج شكلاً؟</h2>
+<div class="contacts">
+<a class="contact" href="tel:0980084924"><div><small>الهاتف</small><strong><bdi>0980084924</bdi></strong></div><span aria-hidden="true">&#8599;</span></a>
+<a class="contact" href="https://www.instagram.com/mo_almouie" target="_blank" rel="noopener"><div><small>إنستغرام</small><strong><bdi>@mo_almouie</bdi></strong></div><span aria-hidden="true">&#8599;</span></a>
+</div>
+<div class="foot-row label"><img class="foot-logo" src="brand/mouie-white.png" width="424" height="204" alt="Mouie"><span>محمد الموعي · مصمم هويات بصرية</span><a href="#top">العودة للأعلى &#8593;</a></div></div></footer>
+<dialog aria-label="عارض الشرائح"><img alt=""><div class="nav"><button data-d="-1">السابقة</button><button data-d="0">إغلاق</button><button data-d="1">التالية</button></div></dialog>
+<script>
+const dlg=document.querySelector('dialog'),big=dlg.querySelector('img');let list=[],at=0,deckNow;
+function show(n){at=(n+list.length)%list.length;big.src=list[at].src;big.alt=list[at].alt}
+document.querySelectorAll('.deck').forEach(deck=>{
+const t=deck.querySelector('.track'),s=[...t.querySelectorAll('.slide')],bar=deck.querySelector('.bar i'),count=deck.querySelector('.count'),[prev,next]=deck.querySelectorAll('.arrow');let cur=0;
+const left=i=>s[i].offsetLeft-s[0].offsetLeft;
+const paint=()=>{count.textContent=(cur+1)+' / '+s.length;bar.style.width=(cur+1)/s.length*100+'%';prev.disabled=cur===0;next.disabled=cur===s.length-1};
+deck.go=(i,smooth=true)=>{cur=Math.max(0,Math.min(s.length-1,i));t.scrollTo({left:left(cur),behavior:smooth?'smooth':'instant'});paint()};
+let timer;t.addEventListener('scroll',()=>{clearTimeout(timer);timer=setTimeout(()=>{cur=s.reduce((b,_,i)=>Math.abs(left(i)-t.scrollLeft)<Math.abs(left(b)-t.scrollLeft)?i:b,0);paint()},90)},{passive:true});
+prev.onclick=()=>deck.go(cur-1);next.onclick=()=>deck.go(cur+1);
+t.onkeydown=e=>{if(e.key==='ArrowLeft'){e.preventDefault();deck.go(cur+1)}if(e.key==='ArrowRight'){e.preventDefault();deck.go(cur-1)}};
+let x=null,from=0,moved=0;
+t.onpointerdown=e=>{moved=0;if(e.pointerType==='mouse'&&e.button===0){x=e.clientX;from=t.scrollLeft}};
+addEventListener('pointermove',e=>{if(x===null)return;const d=e.clientX-x;moved=Math.max(moved,Math.abs(d));if(moved>5){t.classList.add('drag');t.scrollLeft=from-d}});
+addEventListener('pointerup',e=>{if(x===null)return;const d=e.clientX-x;x=null;if(moved>5){t.classList.remove('drag');let n=s.reduce((b,_,i)=>Math.abs(left(i)-t.scrollLeft)<Math.abs(left(b)-t.scrollLeft)?i:b,0);if(n===cur&&Math.abs(d)>60)n=cur+Math.sign(d);deck.go(n)}});
+s.forEach((b,i)=>b.onclick=()=>{if(moved>5)return;deckNow=deck;list=s.map(v=>v.firstElementChild);show(i);dlg.showModal()});
+paint();
+});
+dlg.onclick=e=>{const d=e.target.dataset.d;if(e.target===dlg||d==='0')dlg.close();else if(d)show(at+ +d)};
+dlg.onkeydown=e=>{if(e.key==='ArrowLeft')show(at+1);if(e.key==='ArrowRight')show(at-1)};
+dlg.onclose=()=>deckNow.go(at,false);
+let tx=0;dlg.ontouchstart=e=>tx=e.touches[0].clientX;dlg.ontouchend=e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(at+Math.sign(d))};
+</script>
+</body>
+</html>
